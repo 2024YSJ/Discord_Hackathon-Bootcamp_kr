@@ -4014,3 +4014,36 @@ kt클라우드 부트캠프, AWS·Kubernetes 실습과 온라인 엔지니어 �
 [수료증 발급·전액 무료] 클라우드 컨설팅 직무 부트캠프 1기 | 3일 온라인
 [콘테스트코리아] [서울시립대 × 서울시] 교육비 0원, 생성형 AI 광고영상 제작 과정
 NOC Zero: Learn. Build. Fix.
+FRONTIER//26
+🎓 [데브이벤트] 대학생을 위한 정보보호 기술과 AI 시대의 보안 역량 (강원정보보호지원센터 정보보호 전문교육)
+🇰🇷 [데브이벤트] 2026 비 마이 에이전트(Be My Agent) 공모전
+🇰🇷 [캠퍼스픽] 2026 국가시범도시 AI 아이디어·기술 공모전
+🇰🇷 [캠퍼스픽] [서울대학교] 소형 자율드론 미션 챌린지 참가팀 모집 공고
+🇰🇷 [캠퍼스픽] 상상초월 무비대작전! · 제1회 RAYPLE AI 콘텐츠 공모전
+🇰🇷 [캠퍼스픽] [매일경제] 매경 AladdinX AI 창업경진대회(상금 1,700만원)
+🇰🇷 [캠퍼스픽] 창업천재단, 만 25세 이하 예비 창업자 공개 오디션, 최대 3억 투자
+온라인) KT클라우드 인프라 국비지원 부트캠프_노트북 무상대여
+KT 데이터센터 부트캠프, 서버 구축·운영 실습과 현직자 멘토링으로 취업 준비
+KT클라우드 부트캠프, 비전공자도 서버 기초부터 멀티클라우드 실무까지
+에듀코스 K-뷰티 부트캠프 6기
+KT클라우드 '실시간 온라인' 클라우드 인프라 부트캠프
+채용우대형) KT클라우드 AI데이터센터 인프라 2기 부트캠프
+유한대학교 X 코멘토 현직자 직무부트캠프 프로그램 참여자 모집
+[위비티/웹/모바일/IT] 2026년 생성형 AI를 활용한 사학연금 ESG경영 콘텐츠 공모전
+[위비티/게임/SW] 2027 레드버튼 보드게임 공모전
+[콘테스트코리아] 상상초월 무비대작전! · 제1회 RAYPLE AI 콘텐츠 공모전
+[콘테스트코리아] 2026년 보건의료 빅데이터 미래포럼
+Zero-G Hacks — Free 72-Hour Online 3D CAD & Slicer Hackathon
+The Algo of Delhi 2026 – National Hackathon by Al Glory Thm
+Smart Mobility Innovation Challenge 2026
+DATAXSCAPE 2.0
+Bot Folio
+Webverse
+GENESIS 6
+Build Setu 2026: National Prototype & Ai Hackathon
+Kairos 2027
+[Devfolio] Makeathon 9.0
+Predicting Employee Attrition
+[Codeforces] Codeforces Round 1139 (Div. 2)
+[LeetCode] Biweekly Contest 198
+[LeetCode] Weekly Contest 532
