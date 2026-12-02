@@ -4047,3 +4047,32 @@ Predicting Employee Attrition
 [Codeforces] Codeforces Round 1139 (Div. 2)
 [LeetCode] Biweekly Contest 198
 [LeetCode] Weekly Contest 532
+🇰🇷 [데브이벤트] YAPP × goorm 해커톤 2026 (얍커톤)
+🇰🇷 [데브이벤트] 매경 AladdinX AI 창업경진대회
+🇰🇷 [데브이벤트] 월간 해커톤: HUMAN IN THE LOOP
+[데이콘] 월간 해커톤: HUMAN IN THE LOOP(~01/04)
+[충주] FLIP 48 충주: 48시간 지역 문제해결 해커톤 참가자 모집 (대상 200만원, ~12/14)
+KT클라우드 인프라 '실시간 온라인 교육' 내일배움카드 부트캠프
+AI데이터센터 인프라 전액국비지원 서초 부트캠프
+[한양대 ERICA] 디스플레이 부트캠프 Inventor 초급 교육 안내
+KT클라우드 국비지원 부트캠프, 네트워크 기초부터 멀티클라우드 운영까지
+[언리얼엔진5 부트캠프] 디지털 콘텐츠 버추얼 프로덕션 전문가 과정 6기
+[콘테스트코리아] [YBM] 부스터 AI영상 공모전
+[콘테스트코리아] Trailmark Frontier 사회혁신 리더십 과정 1기
+[콘테스트코리아] [AI Ready Lab] 실험 데이터 통합관리와 AI 기반 연구혁신 실무 활용 세미나
+[콘테스트코리아] [AI 데이터센터 大전환] 핵심 인프라 구축과 운영 최적화 전략 세미나
+HackNexus’27
+OfEd Agent Engineering Hackathon 2026: Data, Evals & Optimisation – Build and Measure AI Agents
+BeachHack Season 8
+DATAFORGE | E-Summit 27'
+Inceptrix 3.0
+Protocol-03
+HackTheFuture Hackathon
+HackGround INDIA 2.0
+SKYVEX'26
+Odisha Energy Innovation Challenge & Hackathon 2027
+[Devfolio] CTF CICADA 2026
+[Devfolio] Minefesto 2K27
+[AtCoder] AtCoder Goods Programming Contest (AtCoder Beginner Contest 490)
+[AtCoder] AtCoder Beginner Contest 491
+[CodeChef] Starters 272
