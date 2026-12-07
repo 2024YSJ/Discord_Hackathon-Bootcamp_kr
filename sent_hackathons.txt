@@ -4122,3 +4122,17 @@ Build & Hired Sprint
 VYTRON'26 Hackathon
 Beyond Limits 2027
 CodeOfDuty Hackathon
+PromptWarsXSyntaxSquad
+🇰🇷 [데브이벤트] Physical AI Hackathon Korea 2026
+🇰🇷 [데브이벤트] 2026 LangChain Personal Agent Hackathon
+🇰🇷 [데브이벤트] NEXT GEUMSAN 중부대학교 AI 해커톤 창업 디자인 경진대회
+[쌍용강북교육센터] 12/28 개강! 생성형 AI 에이전트 기반 클라우드 백엔드 개발자 부트캠프(한장희 강사)
+[청년취업사관학교 새싹 도봉] 전액 무료 / 취업 연계 제조 AI 인재양성 부트캠프 교육생 모집 (~12/13)
+[콘테스트코리아] 제1회 착한전국꽃배달 AI CM송 SNS 홍보 공모전
+[콘테스트코리아] FLIP 48 충주 48시간 지역 문제해결 해커톤
+[콘테스트코리아] [KT Cloud TECH UP] K-Digital Training 실무 인재 양성 과정 모집 (5개 과정)
+[기업마당] 2027년 국산양자컴퓨터 그랜드 제조 챌린지 사업  신규과제 공고
+WEBATHON 3.0
+PROJECT ZERO 2027 | International 36-Hour Online Hackathon – From Zero to Startup
+VERSEHACK 1.0 -Open Innovation Hackathon
+[Codeforces] 2026-2027 ICPC, NERC, Northern Eurasia Finals (Unrated, Online Mirror, ICPC Rules, Teams Preferred)
