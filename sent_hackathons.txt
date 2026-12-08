@@ -4136,3 +4136,29 @@ WEBATHON 3.0
 PROJECT ZERO 2027 | International 36-Hour Online Hackathon – From Zero to Startup
 VERSEHACK 1.0 -Open Innovation Hackathon
 [Codeforces] 2026-2027 ICPC, NERC, Northern Eurasia Finals (Unrated, Online Mirror, ICPC Rules, Teams Preferred)
+ForgeHacks December 2026
+[전국모집/온라인] KT 클라우드 인프라 엔지니어 취업 부트캠프 국비지원
+[국비무료/중식제공/비전공자도 OK] 스마트디바이스 SW개발 in 데이터분석 및 AI 서비스개발 부트캠프 모집중 (~12/14)
+그로스마케팅 국비교육, 광고 운영부터 데이터 분석까지 마케터 취업 준비하기
+[온라인/비대면] KT 클라우드 인프라 엔지니어 취업 부트캠프 국비지원
+[국비무료/비전공자 특화] 서류광탈 이제 그만! 강사만족도 4.9점! 기초부터 취업까지 한번에~ AI데이터분석 기반 서비스 기획 및 개발 마스터 부트캠프(~12/13)
+서버·네트워크 실습부터, kt클라우드 국비 부트캠프
+AI데이터센터 인프라 전액 국비 취업교육 부트캠프
+[위비티/웹/모바일/IT] 한국인공지능올림피아드 (KOAI) 2027
+[콘테스트코리아] 커뮤니버시티 AI 공모전 「우리 삶 속의 열린 대학, AI로 보고 듣고 디자인 하다」
+[콘테스트코리아] 한국인공지능올림피아드 (KOAI) 2027
+[콘테스트코리아] [kt cloud TECH UP] K-Digital Training 실무 인재 양성 과정 모집 (5개 과정)
+Skillinf App Design Challenge 2026 – Design the Future of Skillinf
+OrbitX - Premier Hackathon by Cosmos: The Science Club
+TECHNIKA ’27
+Promptwar hack2skill
+Code Kombat
+DCC Hackathon 2026 – CyberStrike | ROOT PROBE
+Craft N Code (UP)
+Craft N Code (Maharashtra)
+IPL 25.0
+VishwaNova 2.0
+[Devfolio] Thunder Code Season 01
+[Devfolio] HackNorth: Polar Edition
+5-Day AI Evaluation Intensive Course with Google
+[Codeforces] Codeforces Round 1140 (Div. 3)
