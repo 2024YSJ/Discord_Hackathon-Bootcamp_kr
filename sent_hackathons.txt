@@ -4162,3 +4162,30 @@ VishwaNova 2.0
 [Devfolio] HackNorth: Polar Edition
 5-Day AI Evaluation Intensive Course with Google
 [Codeforces] Codeforces Round 1140 (Div. 3)
+🇰🇷 [데브이벤트] Children in STEM · Online Hackathon
+[판교] 로컬AI 임베디드 & 온디바이스 AI 부트캠프 국비지원
+6개월 부트캠프가 부담된다면? Microsoft Azure 무료 온라인 교육
+[판교] 성균관대 로컬AI 임베디드 & 온디바이스 AI 부트캠프 국비지원
+성균관대 AI 부트캠프, 자비부담금 0원으로 배우는 임베디드·온디바이스 개발
+[한미글로벌] GPMU 부트캠프 8기 모집
+성균관대x데이톤) 임베디드&AI온디바이스 개발자 취업 부트캠프
+서초)KT클라우드 AI데이터센터 인프라 부트캠프
+KT클라우드 온라인 인프라 국비교육, KT클라우드가 직접 주관 부트캠프
+[내배카드 12월 15일 개강] AI Shift 서비스 개발자 부트캠프
+[콘테스트코리아] Beyond Your Imagination AI 숏폼 콘테스트
+[콘테스트코리아] 제1회 선봄 AI 박람회
+[콘테스트코리아] 수능 영어 부스터 AI영상 공모전
+[콘테스트코리아] 년 김천시시설관리공단「재난·안전 아이디어 공모전」
+[콘테스트코리아] [대한상공회의소 경기도팹리스아카데미] AI 시스템반도체 설계(3기) 1월 개강 채용연계과정 모집
+[K-Startup] 2026년 모두의 창업 재도전 프로그램 2회차 "Startup Re– AI로 다시 만드는 창업 아이디어" 참여자 모집
+Hackwise: The Hackathon Event | IRIS'27
+Hackathon/Codechallenges
+HackCrypt 2.0: Beyond the Red Line
+30-Day AI Agent Challenge – Build a Working AI Agent, Get It Verified | OfEd Professionals
+BUG2GOLD
+Java training Re-Exam
+Road Safety Hackathon 2027
+JustCodeIt Hackathon
+Bypass CTF
+ChaiAndCode Hackathon
+[AtCoder] AtCoder Heuristic Contest 076
