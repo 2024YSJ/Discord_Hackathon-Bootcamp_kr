@@ -4214,3 +4214,25 @@ Hack Sangram
 MLCodefest Hackathon
 AI AGENT HACKATHON 2026
 [Devfolio] HackTU 8.0
+[전국 온라인]  클라우드 인프라 엔지니어 취업 부트캠프 국비지원 채용우대
+BDAI 동계 부트캠프 FinDA 심화반 3기
+BDAI 동계 부트캠프 Boostmap 기초 4기
+[국비지원 취업과정] 생성형 AI·Figma 활용 UI/UX 웹디자인 & 웹퍼블리싱 취업 부트캠프
+[국민대학교] "AI 실무 교육" 국민대학교 AX-Startup 부트캠프 3기 모집(~1/5)
+[콘테스트코리아] BANDAI NAMCO X Mnet 글로벌 버추얼 보이그룹 서바이벌 오디션
+[콘테스트코리아] AiM 크리스마스 캐롤 '대놓고 AI' 작곡 공모전
+[콘테스트코리아] [성균관대] 온디바이스 AI임베디드 전액무료 부트캠프
+[기업마당] [강원] 2026년 2차 기술사업화 바우처(BIZ-UP) 지원사업 모집 공고(지역성장인재양성체계(앵커)사업)
+EBHIGNA 2K27 Bug2Gold
+CodeSpark India 2027 – National-Level Hackathon 
+Neural Nexus AI/ML Hackathon | Elevate 3.0
+DevSprint 2027 - National Online Hackathon
+Big'O'Battle
+ABHINAVA - 2K26
+Hack'A'Day
+Build With Nova 2.0
+Cryptic Hunt
+[AtCoder] HACK TO THE FUTURE 2027 10回目記念特別本選 オープンコンテスト
+[AtCoder] ALGO ARTIS Programming Contest 2027 January（AtCoder Regular Contest-- 235）
+[LeetCode] Weekly Contest 533
+[CodeChef] Monday Munch - DSA Challenge 033 (Rated)
