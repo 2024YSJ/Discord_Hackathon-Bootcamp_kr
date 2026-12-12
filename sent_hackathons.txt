@@ -4236,3 +4236,17 @@ Cryptic Hunt
 [AtCoder] ALGO ARTIS Programming Contest 2027 January（AtCoder Regular Contest-- 235）
 [LeetCode] Weekly Contest 533
 [CodeChef] Monday Munch - DSA Challenge 033 (Rated)
+MACHINE AGE
+[중앙정보기술인재개발원] AI 서비스 개발자 부트캠프 4기
+판교) 성균관대 임베디드&온디바이스 AI 전액 국비 부트캠프 채용연계형
+채용우대형) AI데이터센터 인프라 전액국비 서초 부트캠프
+채용우대형) KT클라우드 '온라인' 인프라 취업부트캠프
+[위비티/게임/SW] BAGELJAM : CAMPUS - 서울대학교 AI 게임잼
+HackNITR 8.0
+SPICE 01
+Moss Inference Hackathon (Bengaluru Edition): Build Sub-200ms AI Agents.
+EnCode 2027: Code To Innovate
+Singularity
+First Orbit — Build using Kepler
+Sherlock'D : A Detective-Themed CTF Challenge
+CodeSpark India 2027 – National-Level Hackathon  + 3 LAPTOPS  & 3 Lakhs Cash Awards
