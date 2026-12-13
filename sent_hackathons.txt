@@ -4250,3 +4250,10 @@ Singularity
 First Orbit — Build using Kepler
 Sherlock'D : A Detective-Themed CTF Challenge
 CodeSpark India 2027 – National-Level Hackathon  + 3 LAPTOPS  & 3 Lakhs Cash Awards
+[위비티/게임/SW] AI 온이음 DREAM 챌린지 - AI 경진대회
+[콘테스트코리아] [한국원자력협력재단] 2027 원자력 AI 부트캠프 참가자 모집(~'26.12.20)
+Hack On-Line
+ACM CodeNite 2027
+ASIA Hackathon 
+Baloon National Hackathon 2.0
+[Codeforces] Codeforces Round 1141 (Div. 2)
