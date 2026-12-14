@@ -4257,3 +4257,29 @@ ACM CodeNite 2027
 ASIA Hackathon 
 Baloon National Hackathon 2.0
 [Codeforces] Codeforces Round 1141 (Div. 2)
+🇰🇷 [데브이벤트] 성균관대학교 AI캠퍼스 임베디드 & 온디바이스 AI 개발 전문가 양성과정 (100% 국비지원)
+🇰🇷 [데브이벤트] 2026 천안시 AI 기본사회를 위한 아이디어 경진대회
+🇰🇷 [데브이벤트] HACK:ON 겨울 AI 해커톤
+🇰🇷 [데브이벤트] Speed Demon II: Golden Gate Grand Prix — 느린 언어 최적화 온라인 해커톤
+🇰🇷 [캠퍼스픽] 제6회 전국 장애-비장애 대학(원)생 창업경진대회
+[전국 실시간]  클라우드 인프라 엔지니어 취업 온라인 부트캠프 국비지원 채용우대
+[판교] 자율주행, AI로봇 & 온디바이스 AI 부트캠프 국비지원
+채용우대형) KT클라우드 인프라 국비지원 부트캠프_실시간 온라인
+채용우대형) AI데이터센터 인프라 국비지원 부트캠프_오프라인(강남)
+임베디드&온디바이스 AI부트캠프, 성균관대 판교캠퍼스 전액 무료 교육
+[국비무료/중식제공/비전공자도 OK] 스마트디바이스 SW개발 in 데이터분석 및 AI 서비스개발 부트캠프 모집중 (~12/21)
+클라우드 엔지니어 국비지원 교육, KT클라우드 온라인 부트캠프로 AWS·취업 준비
+[글로컬테크아카데미 2기] 4주 단기집중 경남 우주항공·방산 취업 부트캠프
+[콘테스트코리아] 첫선 — 제1회 AI 창작·메이커 등단전
+[콘테스트코리아] 무신사 스튜디오 대학생 AI 브랜드 필름 공모전
+[콘테스트코리아] 캠퍼스 불편수집소 대학생 창업 아이디어 공모전
+[콘테스트코리아] ZENprep Global AI Marketing Challenge
+[콘테스트코리아] 승인제 소개팅 앱 육각형 베타 테스터 30명 모집
+[콘테스트코리아] AI 학습용 대화 녹음 참여자 모집
+[콘테스트코리아] [삼성생명금융서비스] 현직자가 들려주는 ‘AI와 금융의 미래’ 커리어 콘서트
+Robotrix - IEEE Hackathon 
+Open Source Code Camp 2.0 – Open-Source Coding Competition
+Hacktron 2026  
+ASIA Hackathon 
+[Codeforces] Codeforces Round 1142 (Div. 3)
+[AtCoder] The 4th Masters Championship-qual-
