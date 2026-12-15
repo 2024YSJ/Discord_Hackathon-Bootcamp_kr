@@ -4283,3 +4283,32 @@ Hacktron 2026
 ASIA Hackathon 
 [Codeforces] Codeforces Round 1142 (Div. 3)
 [AtCoder] The 4th Masters Championship-qual-
+SunnyHacks Jan 2027
+성균관대 판교캠) 온디바이스 임베디드 AI 전액국비 부트캠프
+[국비무료/비전공자 특화] 4개월만에 마스터! 강사만족도 4.9점! 기초부터 취업까지 한번에~ AI데이터분석 기반 서비스 기획 및 개발 마스터 부트캠프(~12/21)
+[국비무료/중식제공/비전공자도 OK] 데이터분석 및 AI 서비스개발 with 스마트디바이스 SW개발 부트캠프 모집중 (~12/21)
+SM유니버스 개발자 부트캠프, 버추얼 콘텐츠·AI 기술을 배우는 국비지원 취업교육
+[전액무료] 피지컬 AI·온디바이스 AI 부트캠프 12월개강 (서울/대전/울산)
+[전액무료] 피지컬 AI & AI엔지니어 & 자율주행 부트캠프 (겨울방학반 12/28 동시개강★)
+LOOP 2.0 - National Level Hackathon
+Showdownn
+Code Craft
+INVENTRA 2026 – National Innovation Hackathon
+XGEN AI
+CodeStorm
+ORIGINATE 2.0
+Blockchain Hackathon
+Dev Duel
+Pulse Quest
+[Devfolio] SKYVEX'27
+[Devfolio] PeakHacks 2027
+[Devfolio] Electrothon 9.0
+[Devfolio] DevNexus Vidisha
+[Devfolio] Convergence-1.0
+PetFinder.my - AI Fur Good
+[Codeforces] Good Bye 2026
+[Codeforces] 2026-2027 ICPC, SWERC (Unrated, Online Mirror, ICPC Rules, Teams Preferred)
+[AtCoder] AtCoder Beginner Contest 491 (Promotion of Engineer Guild Fes)
+[AtCoder] AtCoder Beginner Contest 492 (Promotion of Engineer Guild Fes)
+[LeetCode] Biweekly Contest 199
+[LeetCode] Weekly Contest 534
