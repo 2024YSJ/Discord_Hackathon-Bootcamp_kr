@@ -4312,3 +4312,21 @@ PetFinder.my - AI Fur Good
 [AtCoder] AtCoder Beginner Contest 492 (Promotion of Engineer Guild Fes)
 [LeetCode] Biweekly Contest 199
 [LeetCode] Weekly Contest 534
+대학교 졸업 후 취업 막막하다면｜IT 국비지원으로 신입 취업 준비하는 방법
+고졸·비전공자 IT 취업 방법｜국비지원 IT 교육으로 포트폴리오부터 취업까지
+[콘테스트코리아] AI Co-Scientist Challenge Korea 2027 (AI 연구동료 경진대회)
+[콘테스트코리아] 제 1회 에임무비 AI 영화 공모전
+Ai Agent Sprint Hackathon
+Cloudathon 
+VishwaNova 2.0 - National Level Project Hackathon
+Agentic Product Hackathon
+Agentic AI Hackathon 
+Shaastra FedEx Hackathon 2027
+Mackathons Primus 2026 | ₹70,000 Prize Pool Hackathon
+CADDATHON
+[Devfolio] Hackpulse : The heist
+[Codeforces] Codeforces Round 1144 (Div. 2)
+[Codeforces] Codeforces Round 1143 (Div. 3)
+[Codeforces] Codeforces Round 1142 (Div. 1)
+[Codeforces] Codeforces Round 1142 (Div. 2)
+[CodeChef] Starters 269(Rated till 6 Star)
