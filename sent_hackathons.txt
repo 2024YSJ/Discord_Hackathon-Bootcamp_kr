@@ -4466,3 +4466,32 @@ KU Hackathon 2027 : A 24-Hour Non-Stop Innovation Challenge
 BuildAndBreak India National Hackathon
 XYRON FLAGFALL 2027
 Winter Data analytics Hackathon
+🇰🇷 [캠퍼스픽] NEXT PRODUCT : 피지컬 AI 메이커톤
+굿모닝아이텍 클라우드 부트캠프, 교육 수료 후 자사 및 유관기업 채용연계
+IT취업 교육기관 전공 없이 시작하는 개발·AI·클라우드 교육
+[국비무료/비전공자 특화] 4개월만에 마스터! 마지막 자리는 당신의 것! 기초부터 취업까지 한번에~ AI데이터분석 기반 서비스 기획 및 개발 마스터 부트캠프(~12/28)
+성균관대학교 기계·로봇 분야 인공지능 개발자 취업 부트캠프
+KT클라우드 직접 주관 '온라인 부트캠프' 인프라 취업 교육
+KT클라우드 실시간 '온라인' 부트캠프
+채용연계형) 클라우드 재해복구 국비지원 부트캠프
+[한국공학대학교] 미래차 청년도약 부트캠프 모집
+관악) 클라우드 '채용연계형' 부트캠프_최대 수료생 50% 채용 목표
+AI 불량검수 프로젝트, 임베디드/온디바이스 부트캠프
+판교) 비전공자 온디바이스 AI 전액 국비지원 부트캠프
+모빌리티 AI개발자부트캠프 자율주행·컴퓨터비전 분야 취업 준비 국비교육
+[2027년 KDT사업_국비지원] 바이오의약품 핵심소재 실무 부트캠프 1기 훈련생 모집 (~1/10)
+[쌍용강북교육센터] 1/18 개강! 생성형 AI 에이전트 기반 클라우드 백엔드 개발자 부트캠프(한장희 강사)
+[위비티/웹/모바일/IT] VIVID RE:PLAY 2.5 AI 영상 창작 공모전
+[콘테스트코리아] CAU AI 창업 해커톤
+[콘테스트코리아] 2026 부산형 앵커 대학생 AI 홍보 콘텐츠 공모전
+Neural Vault: The Black-Box ML Challenge | Neural Nexus'27
+ZECKATHON | Mega-Hackathon 2027 – Win to Get Hired | ₹30 Lakhs Worth of Stipends
+UNBound 1.0: 24-Hour Hackathon
+UEC BuildFest Hackathon 2027
+QuantAI Hackathon 
+ Product Management Hackathon 
+INVERTIX'27
+DV Python Debugging Test 
+Alice, Bob, Go!
+LNMHacks 9.0: CTF 4.O
+[AtCoder] AAL Contest 002: Interactive 24
