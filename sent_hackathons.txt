@@ -4495,3 +4495,21 @@ DV Python Debugging Test
 Alice, Bob, Go!
 LNMHacks 9.0: CTF 4.O
 [AtCoder] AAL Contest 002: Interactive 24
+40명 中 20명 직접 채용 목표 "클라우드 재해복구" 부트캠프
+KT클라우드 인프라 실시간 온라인 부트캠프
+판교) 성균관대 AI온디바이스 전액국비 부트캠프
+(실시간온라인국비) KT클라우드 부트캠프, 멀티 클라우드 구축 및 운영 기술 습득
+자동차 모빌리티 부트캠프, AI 자율주행·교통관제 개발교육
+컴퓨터 관련 직업 종류, 비전공자도 준비할 수 있는 IT기술직
+[콘테스트코리아] NEWTERNITY 앱, 웹사이트 테스터 모집
+CineSynth (🎬 AI Wizarding Film Challenge)
+CTF – Capture The Flag
+CodeOrCope Hackathon
+0xTi 2.0 
+HACK-A-THON 7.0
+CHEM-HACK ’27
+Bit By Bit | Enyugma '27-IIIT Bhagalpur
+Technocrats Innovation Challenge 2k27
+Hack4Insights 2026–27: 24-Hour Data Analytics Hackathon | ITM DataMinds Club
+Blinkpals AI Hackathon
+[Devfolio] Flat Hack
