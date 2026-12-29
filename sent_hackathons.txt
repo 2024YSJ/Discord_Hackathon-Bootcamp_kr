@@ -4554,3 +4554,33 @@ MechNova: New Year Edition
 Build a Bot 4.0
 Easwari AAKAM Hackfest '27
 [AtCoder] AtCoder Heuristic Contest 077
+AI for Human Impact
+🇰🇷 [데브이벤트] CAU AI 창업 해커톤
+🇰🇷 [데브이벤트] HACK:ON 겨울 AI 해커톤 온라인 부문
+🇰🇷 [데브이벤트] Cloud9 x JetBrains: Sky's The Limit Hackathon 2026
+🇰🇷 [데브이벤트] 위글톤 1월 · 작심삼일 해커톤
+🇰🇷 [데브이벤트] Twilio Voice AI Hackathon
+🇰🇷 [데브이벤트] 제1회 AI 문해력 경진대회
+🇰🇷 [데브이벤트] 제3회 컴투스 글로벌 게임개발 공모전 '컴:온'
+[부산인력개발원] PLC·전기·로봇 스마트제조공정 로보틱스 부트캠프 5회차
+성균관대 국비지원 온디바이스 AI·로봇 개발자 취업 부트캠프
+(전액지원 국비교육) 자동차·교통 분야 AI 개발자 취업 부트캠프
+(채용연계 최대10명 목표)  클라우드 솔루션 엔지니어 국비지원 부트캠프
+채용연계) 클라우드 재해복구 부트캠프 수강생50% 직접채용 목표
+MBN 현직자와 함께하는 K-미디어 부트캠프 세종 1기 모집(~1/24)
+[전액 무료] 한양대 AI 숏폼드라마 제작 과정 수강생 모집
+[멋쟁이사자처럼] 피지컬 AI 로봇 SW 개발자 부트캠프 1기
+[위비티/게임/SW] 스마트플레이 로블록스 윈터 잼 (로블록스 게임 개발 공모전)
+[콘테스트코리아] [국립경국대학교] 2027 AI 활용 융합인문 연구캠프 참가자 모집
+[콘테스트코리아] AI 에이전트 「갈비스」 서포터즈 1기 — 같이 놀아 줄 첫 멤버 구해요
+[콘테스트코리아] [SK텔레콤 × 대전창조경제혁신센터] 2027 대전 고등학생 AI 창업 체험 프로그램 참가자 모집
+SynapseForge 2026: Autonomous AI & Code Sprint
+Speed Demon II: Golden Gate Grand Prix
+The Flutter Protocol 
+Punehacks
+Code Club Online Assessment (FY)
+Hack Your Path 8.0
+Ignition: online project competition, January 2027
+HACKAXIOS 2K27
+Espresso - 100 Day DSA Challenge
+[Devfolio] HorizonFest 2027
