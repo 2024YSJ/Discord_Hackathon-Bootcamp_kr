@@ -4584,3 +4584,26 @@ Ignition: online project competition, January 2027
 HACKAXIOS 2K27
 Espresso - 100 Day DSA Challenge
 [Devfolio] HorizonFest 2027
+🇰🇷 [캠퍼스픽] 제1회 AI 문해력 경진대회
+금융권 AI 개발자 취업, 핀테크·금융 데이터 분석 국비지원 부트캠프
+자사·유관기업 채용연계형 클라우드 엔지니어 취업 부트캠프, 국비지원 실무교육
+[MBC아카데미] 조직도 부트캠프 ‘콘텐츠 디지털 마케팅’ 기업 실무
+[KN아카데미] GMP AI 프로젝트 부트캠프 2기
+자율주행 AI 개발자 취업 부트캠프, 컴퓨터비전·디지털 트윈 실무교육
+[국비무료/비전공자 특화] 4개월만에 마스터! 선착순 3명! 기초부터 취업까지 한번에~ AI데이터분석 기반 서비스 기획 및 개발 마스터 부트캠프(~1/4)
+[9일 부트캠프] 메타 광고 실집행부터 포트폴리오 완성까지! '메타광고나인 2기' 모집!
+[콘테스트코리아] 이비터짐 서포터즈 앱 테스터 모집
+[콘테스트코리아] [국비지원-AI캠퍼스] 현장 데이터 기반 Vision AI & 산업분야 Vertical AI 융합 전문가 양성 강남 7회차/종로 8회차
+[콘테스트코리아] [피지컬 AI 혁신] 휴머노이드 대전환을 위한 로봇용 학습데이터 구축과 활용 세미나
+DataVerse 2.0
+TECHNOVATION 2027 - Bug Hunt & Code Auditor 
+Grand Hackathon – Technovation 2027
+HackSync 2027 -24 hour hackathon
+Codeft 7.0
+ARONEX 1.0 – 24 Hours National Level Hackathon
+Code Club Online Assessment (SY and TY)
+DEVWARS
+Build for Viksit Bharat
+Sudo Code
+[Codeforces] Educational Codeforces Round 198 (Rated for Div. 2)
+[Codeforces] Codeforces Round 1145 (Div. 2)
