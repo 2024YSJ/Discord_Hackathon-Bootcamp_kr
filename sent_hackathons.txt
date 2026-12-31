@@ -4607,3 +4607,18 @@ Build for Viksit Bharat
 Sudo Code
 [Codeforces] Educational Codeforces Round 198 (Rated for Div. 2)
 [Codeforces] Codeforces Round 1145 (Div. 2)
+[콘테스트코리아] 제 1회 키움증권 AI 트레이딩 에이전트 해커톤
+[콘테스트코리아] [KG IT캠프] AI 기반 지능형 보안관제(SOC) 운영 전문가 과정
+[콘테스트코리아] (보안 파트 직장인 무료교육) 보안을 직접 실현하는 IT·보안 실무부터 보안 관리·인증까지 기초·심화 과정
+Robotic Innovation Challenge
+Bharat Edge Builders 2027
+Parallax - Quantitative Trading Challenge
+Project Expo
+Zenith
+ANVAY : IGNITE THE IMPOSSIBLE
+AndroForge '27
+OrangeCat Hiring Hackathon 2027 – Build Sovereign AI for India
+Navonmesh 27
+Neurathon 2027
+[LeetCode] Biweekly Contest 200
+[LeetCode] Weekly Contest 536
