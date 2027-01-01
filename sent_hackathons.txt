@@ -4622,3 +4622,27 @@ Navonmesh 27
 Neurathon 2027
 [LeetCode] Biweekly Contest 200
 [LeetCode] Weekly Contest 536
+[디벨로켓] 게임 기획자 부트캠프
+추가모집) 로컬AI 온디바이스 부트캠프, 전액 국비지원 취업 교육
+[내배카드 01월 26일 개강] AI/AX 서비스 풀스택 (Spring AI) 개발자 부트캠프
+[내배카드 01월 26일 개강] AI 에이전트 서비스 개발자 부트캠프 - RAG, MCP, MLOps
+[내배카드 01월 26일 개강] AI Shift 서비스 개발자 부트캠프
+AWS·Kubernetes 클라우드 엔지니어 부트캠프｜서버·가상화 실무와 채용연계
+[위비티/웹/모바일/IT] 제 1회 키움증권 AI 트레이딩 에이전트 해커톤
+[콘테스트코리아] 년 인문사회·예체능 AI 아이디어 경진대회
+[콘테스트코리아] AI를 켜고 보는 AI 자격증 시험 Foundation 응시자 모집
+MockAgent AI Hackathon 2027 – Build, Test & Innovate AI Agents
+QuillCTF January 2027
+ASTRAVA v2
+Hackathon-AI for Business Reinvention
+HACKATHON- BEYOND AI VERSE
+HackXelerate ’27 – National Level 24-Hour Hackathon
+Turbo Horizon 1.0
+Incursion of Coders — 8-Hour Build Hackathon
+OBSCURA_27
+AdaptBuildX
+[Devfolio] HackJNU5.0
+[Devfolio] Astrathon
+[Devfolio] DAY ZERO 2027
+[Devfolio] CUREX 2K27  National-Level Hackathon
+Predict Rental Price
