@@ -4646,3 +4646,17 @@ AdaptBuildX
 [Devfolio] DAY ZERO 2027
 [Devfolio] CUREX 2K27  National-Level Hackathon
 Predict Rental Price
+목업 말고 실제 이체까지! 금융 AI 해커톤 참가자 모집 [Bank in Terminal]
+채용연계형) 클라우드 중견기업 취업기회, 수료생 50% 정규직 채용 목표 부트캠프
+임베디드&온디바이스 전액 국비지원 부트캠프
+클라우드 엔지니어 채용연계 국비교육｜서버·AWS·쿠버네티스 실무 부트캠프
+Echelon 2.0 AIxCyberSecurity Hackathon
+PROMPT TO PIXEL | VEKTO ’27 × OSEN Tech Fest
+HACK 60 | VEKTO ’27 × OSEN Tech Fest
+BLIND 30 | VEKTO ’27 × OSEN Tech Fest
+CLONE 5 | VEKTO ’27 × OSEN Tech Fest
+Tesseract-2027
+National Space Hackathon 2027
+DAWN 2027
+InnovateNSUT'27
+[CodeChef] Monday Munch - DSA Challenge 036 (Rated)
